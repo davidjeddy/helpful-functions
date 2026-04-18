@@ -1,0 +1,33 @@
+{
+  "name": "davidjeddy/helpful-functions",
+  "description": "Helpful Functions",
+  "keywords": [],
+  "homepage": "https://github.com/davidjeddy/helpful-functions#readme",
+  "type": "library",
+  "license": "MIT",
+  "authors": [
+    {
+      "name": "David J Eddy",
+      "email": "me@davidjeddy.com",
+      "homepage": "http://www.davidjeddy.com",
+      "role": "Creator"
+    }
+  ],
+  "support": {
+    "issues": "https://github.com/davidjeddy/helpful-functions/issues",
+    "source": "https://github.com/davidjeddy/helpful-functions"
+  },
+  "require": {
+    "php": ">=7.0"
+  },
+  "require-dev": {
+    "codeception/codeception":  "^2.0",
+    "codeception/specify":      "^0.4.3",
+    "codeception/verify":       "^0.3.0"
+  },
+  "autoload": {
+    "psr-4": {
+      "dje\\": "src"
+    }
+  }
+}
